@@ -2399,7 +2399,7 @@ var qrcode = function() {
 var $ = function (id) { return document.getElementById(id); };
 var S = null, pool = [], sol = [], badAt = -1, endAt = 0, busy = false, tick = null;
 
-var API = 'ЖЕР_СИЗДИН_EXEC_ШИЛТЕМЕ';
+var API ='https://script.google.com/macros/s/AKfycb.../exec';
 function call(name) {
   var args = [].slice.call(arguments, 1);
   return fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ fn: name, args: args }) })
